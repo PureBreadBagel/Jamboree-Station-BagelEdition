@@ -2527,3 +2527,20 @@ Entries:
       message: New guidebook entry "NTSL Scripting" with example scripts.
   id: 198
   time: '2026-11-24T17:11:39.0000000+00:00'
+- author: PureBreadBagel
+  changes:
+    - type: Fix
+      message: A grid being split no longer annihilates all wires and displaces decals.
+    - type: Tweak
+      message: Thermobaths can go up to 650K
+    - type: Fix
+      message: >-
+        Reduced atmospheric temperature transfer efficiency for beakers. Meaning
+        they can  no longer be cooled down faster than a thermobath can supply
+        heat.
+    - type: Fix
+      message: >-
+        If you see this on discord, it means I managed to get the changelog bot
+        working.
+  id: 199
+  time: '2026-12-21T17:11:21.0000000+00:00'
